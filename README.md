@@ -1,6 +1,6 @@
 # NLP Based Resume Analyzer
 
-## Link: https://resume-analyzer-rouge-psi.vercel.app/
+## Link: https://resumeanalyzer.jswlom.space/
 
 *(Resume × JD Matcher)*
 
